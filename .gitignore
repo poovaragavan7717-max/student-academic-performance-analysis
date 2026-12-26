@@ -1,0 +1,23 @@
+# Java / Spring Boot
+backend/target/
+*.class
+*.jar
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Environment files
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
